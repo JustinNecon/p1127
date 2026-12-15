@@ -1,5 +1,5 @@
 {
-  "updatedAt": "23:52:13 15/12/2026",
+  "updatedAt": "00:07:52 16/12/2026",
   "months": [
     {
       "title": "THÁNG 12 / 2026",
@@ -127,13 +127,13 @@
           {
             "dayNum": 15,
             "inMonth": true,
-            "isToday": true,
+            "isToday": false,
             "bookings": []
           },
           {
             "dayNum": 16,
             "inMonth": true,
-            "isToday": false,
+            "isToday": true,
             "bookings": [
               {
                 "code": "261216",
