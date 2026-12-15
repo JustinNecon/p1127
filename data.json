@@ -1,0 +1,716 @@
+{
+  "updatedAt": "18:52:58 14/12/2026",
+  "months": [
+    {
+      "title": "THÁNG 12 / 2026",
+      "weeks": [
+        [
+          {
+            "dayNum": 30,
+            "inMonth": false,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 1,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 2,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 3,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 4,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261204",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 5,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261204",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 6,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 7,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 8,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 9,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261209",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 10,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261209",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 11,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261209",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 12,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 13,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 14,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 15,
+            "inMonth": true,
+            "isToday": true,
+            "bookings": []
+          },
+          {
+            "dayNum": 16,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261216",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 17,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261216",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 18,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261216",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 19,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 20,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 21,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 22,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 23,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 24,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261224",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 25,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261224",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 26,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261224",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 27,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261224",
+                "guest": ""
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "dayNum": 28,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261224",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 29,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261224",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 30,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 31,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 1,
+            "inMonth": false,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 2,
+            "inMonth": false,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 3,
+            "inMonth": false,
+            "isToday": false,
+            "bookings": []
+          }
+        ]
+      ]
+    },
+    {
+      "title": "THÁNG 01 / 2027",
+      "weeks": [
+        [
+          {
+            "dayNum": 28,
+            "inMonth": false,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261224",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 29,
+            "inMonth": false,
+            "isToday": false,
+            "bookings": [
+              {
+                "code": "261224",
+                "guest": ""
+              }
+            ]
+          },
+          {
+            "dayNum": 30,
+            "inMonth": false,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 31,
+            "inMonth": false,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 1,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 2,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 3,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 4,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 5,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 6,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 7,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 8,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 9,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 10,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 11,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 12,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 13,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 14,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 15,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 16,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 17,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 18,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 19,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 20,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 21,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 22,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 23,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 24,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 25,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 26,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 27,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 28,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 29,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 30,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 31,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ]
+      ]
+    },
+    {
+      "title": "THÁNG 02 / 2027",
+      "weeks": [
+        [
+          {
+            "dayNum": 1,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 2,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 3,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 4,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 5,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 6,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 7,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 8,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 9,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 10,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 11,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 12,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 13,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 14,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 15,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 16,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 17,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 18,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 19,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 20,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 21,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ],
+        [
+          {
+            "dayNum": 22,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 23,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 24,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 25,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 26,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 27,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          },
+          {
+            "dayNum": 28,
+            "inMonth": true,
+            "isToday": false,
+            "bookings": []
+          }
+        ]
+      ]
+    }
+  ]
+}
