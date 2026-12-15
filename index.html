@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lịch Phòng P1127</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #f4f6f8; color: #222; margin: 0; padding: 16px; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; background: #fff; padding: 14px 18px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .topbar h1 { margin: 0; font-size: 18px; color: #1F4E3D; }
+    .meta { font-size: 13px; color: #666; display: flex; align-items: center; gap: 10px; }
+    .btn { background: #1F4E3D; color: #fff; border: none; padding: 7px 14px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600; }
+    .btn:hover { background: #16382c; }
+    .month-card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.08); margin-bottom: 24px; }
+    .month-title { background: #E6F4EA; color: #1F4E3D; font-weight: 700; padding: 12px 16px; font-size: 15px; border-bottom: 1px solid #cce3d4; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 720px; table-layout: fixed; }
+    th { background: #1F4E3D; color: #fff; padding: 9px 6px; font-size: 13px; text-align: center; }
+    td { border: 1px solid #e0e0e0; vertical-align: top; height: 86px; padding: 0; }
+    .day-num { text-align: right; font-size: 12px; font-weight: 700; padding: 4px 8px; background: #f2f2f2; color: #222; }
+    .out-month { background: #fafafa; }
+    .out-month .day-num { color: #bbb; background: #f9f9f9; }
+    .today .day-num { background: #1F4E3D; color: #fff; }
+    .cell-body { padding: 6px; font-size: 12px; line-height: 1.35; }
+    .booked { background: #D9EAD3; color: #1E4620; }
+    .conflict { background: #F4CCCC; color: #990000; }
+    .bk-item { margin-bottom: 4px; padding-bottom: 4px; border-bottom: 1px dashed rgba(0,0,0,0.15); }
+    .bk-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+    .bk-code { font-weight: 700; }
+    .bk-guest { font-size: 11px; opacity: 0.9; }
+    .loading { text-align: center; padding: 40px; color: #666; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <h1>Lịch Phòng P1127 (3 Tháng)</h1>
+      <div class="meta">
+        <span id="updated-time">Đang tải dữ liệu...</span>
+        <button class="btn" onclick="loadData()">↻ Làm mới</button>
+      </div>
+    </div>
+    <div id="app" class="loading">Đang tải lịch phòng...</div>
+  </div>
+
+  <script>
+    async function loadData() {
+      document.getElementById('updated-time').textContent = 'Đang cập nhật...';
+      try {
+        // Thêm ?t= để trình duyệt luôn lấy bản data.json mới nhất, không dùng cache cũ
+        const res = await fetch('./data.json?t=' + Date.now());
+        const data = await res.json();
+        renderCalendar(data);
+      } catch (err) {
+        document.getElementById('app').innerHTML = '<p style="color:red">Không tải được dữ liệu lịch.</p>';
+      }
+    }
+
+    function renderCalendar(data) {
+      document.getElementById('updated-time').textContent = 'Cập nhật lúc: ' + data.updatedAt;
+      const headers = ['Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7', 'Chủ nhật'];
+      let html = '';
+
+      data.months.forEach(m => {
+        html += `<div class="month-card"><div class="month-title">${m.title}</div><div class="table-wrap"><table><thead><tr>`;
+        headers.forEach(h => html += `<th>${h}</th>`);
+        html += `</tr></thead><tbody>`;
+
+        m.weeks.forEach(week => {
+          html += `<tr>`;
+          week.forEach(day => {
+            let tdClass = !day.inMonth ? 'out-month' : '';
+            if (day.isToday) tdClass += ' today';
+            if (day.bookings.length === 1) tdClass += ' booked';
+            if (day.bookings.length > 1) tdClass += ' conflict';
+
+            let itemsHtml = day.bookings.map(b =>
+              `<div class="bk-item"><div class="bk-code">${b.code}</div>${b.guest ? `<div class="bk-guest">(${b.guest})</div>` : ''}</div>`
+            ).join('');
+
+            html += `<td class="${tdClass}">
+              <div class="day-num">${day.dayNum}</div>
+              <div class="cell-body">${itemsHtml}</div>
+            </td>`;
+          });
+          html += `</tr>`;
+        });
+
+        html += `</tbody></table></div></div>`;
+      });
+
+      document.getElementById('app').className = '';
+      document.getElementById('app').innerHTML = html;
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
