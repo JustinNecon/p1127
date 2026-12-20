@@ -1,5 +1,5 @@
 {
-  "updatedAt": "23:52:06 20/12/2026",
+  "updatedAt": "00:07:07 21/12/2026",
   "months": [
     {
       "title": "THÁNG 12 / 2026",
@@ -172,7 +172,7 @@
           {
             "dayNum": 20,
             "inMonth": true,
-            "isToday": true,
+            "isToday": false,
             "bookings": []
           }
         ],
@@ -180,7 +180,7 @@
           {
             "dayNum": 21,
             "inMonth": true,
-            "isToday": false,
+            "isToday": true,
             "bookings": []
           },
           {
