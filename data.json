@@ -1,5 +1,5 @@
 {
-  "updatedAt": "12:49:52 30/12/2026",
+  "updatedAt": "12:50:44 30/12/2026",
   "months": [
     {
       "title": "THÁNG 12 / 2026",
@@ -273,25 +273,45 @@
             "dayNum": 31,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "261231",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 1,
             "inMonth": false,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "261231",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 2,
             "inMonth": false,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "261231",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 3,
             "inMonth": false,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "261231",
+                "guest": ""
+              }
+            ]
           }
         ]
       ]
@@ -332,25 +352,45 @@
             "dayNum": 31,
             "inMonth": false,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "261231",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 1,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "261231",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 2,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "261231",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 3,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "261231",
+                "guest": ""
+              }
+            ]
           }
         ],
         [
@@ -358,7 +398,12 @@
             "dayNum": 4,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "261231",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 5,
@@ -370,13 +415,23 @@
             "dayNum": 6,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270106",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 7,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270106",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 8,
@@ -420,25 +475,45 @@
             "dayNum": 14,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270114",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 15,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270114",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 16,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270114",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 17,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270114",
+                "guest": ""
+              }
+            ]
           }
         ],
         [
@@ -446,7 +521,12 @@
             "dayNum": 18,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270114",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 19,
@@ -476,13 +556,23 @@
             "dayNum": 23,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270123",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 24,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270123",
+                "guest": ""
+              }
+            ]
           }
         ],
         [
