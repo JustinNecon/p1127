@@ -1,5 +1,5 @@
 {
-  "updatedAt": "20:22:07 02/01/2027",
+  "updatedAt": "20:37:06 02/01/2027",
   "months": [
     {
       "title": "THÁNG 12 / 2026",
@@ -697,19 +697,34 @@
             "dayNum": 12,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270212",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 13,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270212",
+                "guest": ""
+              }
+            ]
           },
           {
             "dayNum": 14,
             "inMonth": true,
             "isToday": false,
-            "bookings": []
+            "bookings": [
+              {
+                "code": "270212",
+                "guest": ""
+              }
+            ]
           }
         ],
         [
